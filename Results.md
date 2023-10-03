@@ -14,7 +14,7 @@
 |      5 | Tamjeed Hira                    | tamjeedh@student.iul.ac.in  | BTech    |      3 | B         |      24 | 19 mins 28 secs |
 |      6 | Mohd Faisal Hasan               | faisalhhh@student.iul.ac.in | BTech    |      1 | E         |      24 | 24 mins 48 secs |
 |      7 | Mohammad Roman                  | mddroman@student.iul.ac.in  | BTech    |      2 | C         |      24 | 24 mins 57 secs |
-|      8 | Sayed Afaq Ahmed                | sayedafaq@student.iul.ac.in | BTech    |      3 | nan       |      23 | 19 mins 28 secs |
+|      8 | Sayed Afaq Ahmed                | sayedafaq@student.iul.ac.in | BTech    |      3 | -         |      23 | 19 mins 28 secs |
 |      9 | Mohammad Saad Aslam             | mohdsad@student.iul.ac.in   | BTech    |      3 | B         |      23 | 26 mins 43 secs |
 |     10 | Fraz ahmad haidry               | frazhaidr@student.iul.ac.in | BTech    |      2 | B         |      23 | 32 mins 21 secs |
 |     11 | Apoorva Mishra                  | apoorva@student.iul.ac.in   | BTech    |      2 | A         |      22 | 18 mins 0 secs  |
@@ -25,8 +25,8 @@
 |     16 | Yusuf Jamal                     | yjamal@student.iul.ac.in    | BTech    |      2 | D         |      21 | 20 mins 56 secs |
 |     17 | yasir khan                      | yrkhan@student.iul.ac.in    | Diploma  |      3 | A         |      21 | 21 mins 40 secs |
 |     18 | Abdul Rahman                    | rahmanabl@student.iul.ac.in | BTech    |      1 | A         |      21 | 22 mins 16 secs |
-|     19 | Nihal Gupta                     | nigupta@student.iul.ac.in   | BTech    |      2 | nan       |      21 | 25 mins 9 secs  |
-|     20 | Muhammad Saad kamal             | saadkamal@student.iul.ac.in | BTech    |      1 | nan       |      21 | 26 mins 7 secs  |
+|     19 | Nihal Gupta                     | nigupta@student.iul.ac.in   | BTech    |      2 | -         |      21 | 25 mins 9 secs  |
+|     20 | Muhammad Saad kamal             | saadkamal@student.iul.ac.in | BTech    |      1 | -         |      21 | 26 mins 7 secs  |
 |     21 | Gulfam Rabbani                  | rgulfam@student.iul.ac.in   | BTech    |      2 | B         |      21 | 31 mins 56 secs |
 |     22 | MOHD ALI JASIM                  | malijasim@student.iul.ac.in | BTech    |      3 | B         |      21 | 32 mins 40 secs |
 |     23 | MD ARFAKSHAD                    | arfakshad@student.iul.ac.in | BTech    |      2 | B         |      21 | 33 mins 35 secs |
@@ -38,7 +38,7 @@
 |     29 | Fahad shail                     | fahads@student.iul.ac.in    | BCA      |      2 | C         |      20 | 19 mins 47 secs |
 |     30 | Munaaf Nadeem Qazi              | munaaf@student.iul.ac.in    | BTech    |      1 | F         |      20 | 28 mins 53 secs |
 |     31 | Ubaid Rehman                    | ubaidrhm@student.iul.ac.in  | BTech    |      2 | D         |      20 | 29 mins 8 secs  |
-|     32 | Mohammad muqeem                 | muqeemm@student.iul.ac.in   | BTech    |      2 | nan       |      20 | 30 mins 40 secs |
+|     32 | Mohammad muqeem                 | muqeemm@student.iul.ac.in   | BTech    |      2 | -         |      20 | 30 mins 40 secs |
 |     33 | Hardik Singh                    | sinhardik@student.iul.ac.in | BTech    |      2 | B         |      20 | 32 mins 8 secs  |
 |     34 | Syed Zeeshan Anwar              | anwarzees@student.iul.ac.in | BTech    |      1 | G         |      20 | 34 mins 52 secs |
 |     35 | Mohd Adnan Sheikh               | adnanshek@student.iul.ac.in | BTech    |      2 | E         |      19 | 12 mins 10 secs |
@@ -59,17 +59,17 @@
 |     50 | Abdul Malik                     | amalikcse@student.iul.ac.in | BTech    |      1 | A         |      17 | 30 mins 35 secs |
 |     51 | Abdul Ali                       | aalicse@student.iul.ac.in   | BTech    |      1 | A         |      17 | 30 mins 49 secs |
 |     52 | Syed Abrar Husain               | Syedabrar@student.iul.ac.in | BTech    |      1 | G         |      16 | 15 mins 22 secs |
-|     53 | Mohd Hamza Khan                 | hamzacse@student.iul.ac.in  | BTech    |      2 | nan       |      16 | 17 mins 52 secs |
+|     53 | Mohd Hamza Khan                 | hamzacse@student.iul.ac.in  | BTech    |      2 | -         |      16 | 17 mins 52 secs |
 |     54 | Prateek Chandra Srivastava      | cprateek@student.iul.ac.in  | BCA      |      2 | F         |      16 | 17 mins 57 secs |
-|     55 | Muhammad Adnan Khan             | adnanbtcs@student.iul.ac.in | BTech    |      1 | nan       |      16 | 25 mins 43 secs |
+|     55 | Muhammad Adnan Khan             | adnanbtcs@student.iul.ac.in | BTech    |      1 | -         |      16 | 25 mins 43 secs |
 |     56 | Abdurraheem                     | raheemcs@student.iul.ac.in  | BTech    |      1 | A         |      16 | 30 mins 51 secs |
 |     57 | Ali Ashjaa                      | aliashjaa@student.iul.ac.in | BTech    |      2 | A         |      15 | 9 mins 3 secs   |
 |     58 | Syed mohd adeeb Hussain         | adeebhs@student.iul.ac.in   | BTech    |      1 | G         |      15 | 13 mins 29 secs |
-|     59 | Akshat kashyap                  | akshatcse@student.iul.ac.in | BTech    |      2 | nan       |      15 | 16 mins 43 secs |
+|     59 | Akshat kashyap                  | akshatcse@student.iul.ac.in | BTech    |      2 | -         |      15 | 16 mins 43 secs |
 |     60 | Shaqib Khan                     | Shaqib@student.iul.ac.in    | BTech    |      1 | G         |      15 | 19 mins 14 secs |
 |     61 | Syed wasif hussain              | syedwasif@student.iul.ac.in | BTech    |      2 | D         |      15 | 19 mins 24 secs |
 |     62 | Sabba Perween                   | sabbaper@student.iul.ac.in  | BTech    |      2 | D         |      15 | 28 mins 16 secs |
-|     63 | Abdullah                        | abbdallah@student.iul.ac.in | Diploma  |      3 | nan       |      15 | 29 mins 20 secs |
+|     63 | Abdullah                        | abbdallah@student.iul.ac.in | Diploma  |      3 | -         |      15 | 29 mins 20 secs |
 |     64 | Priyanshu John                  | priyansjo@student.iul.ac.in | BTech    |      1 | F         |      15 | 33 mins 16 secs |
 |     65 | MOHD YUNUS                      | mryunus@student.iul.ac.in   | BTech    |      1 | E         |      14 | 21 mins 22 secs |
 |     66 | Abdullah qidwai                 | abdullq@student.iul.ac.in   | BTech    |      1 | A         |      14 | 26 mins 0 secs  |
